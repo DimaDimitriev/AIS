@@ -1,0 +1,6 @@
+{
+  "name": "Microservices Backend Labs 2-7",
+  "description": "Unified Python (FastAPI) microservices backend implementing Labs 2-7: Consul, Nginx LB, OpenAPI, Strawberry GraphQL, RabbitMQ Saga, Kafka CQRS/Event Sourcing, gRPC Circuit Breaker, and JWT/RBAC/Rate Limiting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
